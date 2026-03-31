@@ -1,0 +1,1 @@
+$env.POLKIT_AGENT_HELPER_1 = "/usr/lib/polkit-1/polkit-agent-helper-1"

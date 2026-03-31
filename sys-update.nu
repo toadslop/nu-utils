@@ -3,6 +3,9 @@ export def system-update () {
   try { fwupdmgr refresh } catch { }
   sudo fwupdmgr update
 
+  print "Updating patched pacman packages...\n"
+  update-pkgs
+
   print "Updating system with pacman...\n"
   sudo pacman -Syu
 
