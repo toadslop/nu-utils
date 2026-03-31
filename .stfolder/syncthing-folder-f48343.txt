@@ -1,5 +1,0 @@
-# This directory is a Syncthing folder marker.
-# Do not delete.
-
-folderID: wnmrw-2nupt
-created: 2026-03-20T10:52:23+09:00
